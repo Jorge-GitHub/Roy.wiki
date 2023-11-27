@@ -1,10 +1,10 @@
 ![Anything you want, you got it.](https://jorge-github.github.io/Roy/web/HTML/images/logo-biggerfont-white.PNG)
 
----
+
 # Roy - Logging for .NET Core
-Anything you want, you got it. Anything you need, you got it. Anything at all, you got it, baby. Logging service library.
+Anything you want, you got it. Anything you need, you got it. Anything at all, you got it, baby. Logging service library for .NET.
 
-
+---
 ### Features
 
 Roy by default will save the exceptions and logs on the “exceptions” and "logs" folders. These folders will be created inside the bin folder. This behavior can be changed by using the LogExtension.Settings object.
