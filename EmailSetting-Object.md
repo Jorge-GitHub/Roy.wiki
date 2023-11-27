@@ -18,7 +18,7 @@ _Parameters:_
 | Receivers| List<ReceiverSetting> | Email receivers. |
 | LevelsToReport | List<[Level](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Enum)>| Exception levels to report. If null or empty, it will email all the exceptions. |
 | DisableEmailSending | bool | Flag that determinate whether to disable or not sending the emails to the list. |
-| Language | Language | Language to use for the email format. Currently Roy supports English, Spanish, French, and German. **The default value is _English_** |
+| Language | [Language](https://github.com/Jorge-GitHub/Roy/wiki/Language-Enum)| Language to use for the email format. Currently Roy supports English, Spanish, French, and German. **The default value is _English_** |
 | Culture | [CultureInfo](https://learn.microsoft.com/en-us/dotnet/api/system.globalization.cultureinfo?view=net-8.0)| Culture to apply to the logging. |
 
 
