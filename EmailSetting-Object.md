@@ -22,5 +22,25 @@ _Parameters:_
 | Culture | [CultureInfo](https://learn.microsoft.com/en-us/dotnet/api/system.globalization.cultureinfo?view=net-8.0)| Culture to apply to the logging. |
 
 
+_Sample Code_
+
+```cs
+using Roy.Logging;
+
+public void AmazingCode()
+{
+        EmailSetting settings = new EmailSetting();
+        settings.Server.Host = "smtp.yourserver.email";
+        settings.From = "roy@emailme.com";
+        settings.DisplayNameFrom = "ROY Logger";
+        settings.DefaultIsTextBody = false;
+        settings.UserAccount = "youraccount@emailme.com";
+        settings.UserPassword = "password";
+        ReceiverSetting receiver = new ReceiverSetting();
+        receiver.To = "royfriend@emailme.com";
+        settings.Receivers.Add(receiver);
+
+        LogExtension.Settings.Exception.Emails.Add(setting);
+}
 
 
