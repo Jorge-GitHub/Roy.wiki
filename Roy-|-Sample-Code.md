@@ -150,4 +150,30 @@ public class YourClass
 ```
 ---
 
+_Passing StackFrame_
+
+You can pass a [StackFrame](https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.stackframe?view=net-8.0) to the exception/log method.   
+
+**Note:** Roy will log the method information if a [StackFrame](https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.stackframe?view=net-8.0) is passed and LoadInformationSettings.LogMethodInformation is set to true.
+
+```cs
+using Roy.Logging;
+
+public class YourClass 
+{
+  public void AmazingCode()
+  {
+       try
+       {
+          LogExtension.Settings.Exception.LoadInformationSettings.LogMethodInformation = true;
+       }
+       catch (Exception ex)
+       {
+          StackTrace trace = new StackTrace(new StackFrame(1, true));
+          ex.SaveAsync(trace);
+       }
+   }
+}
+```
+---
 
