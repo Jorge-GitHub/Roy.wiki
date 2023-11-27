@@ -9,7 +9,7 @@ _Parameters:_
 | FolderLocation| string | Folder Location to save the application's exceptions/logs. If null or empty, the folder to use will be the running assembly location + exceptions/log. |
 | FileName | string  | File to save the application's exceptions/logs. If null or empty, each exception/logs will have its own file. The file's name will be the exception/logs's Id. The Id is a Guid generated during the run time. |
 | DefaultFolderName | string  | Folder's name to use in case the folder location is null or empty. Default value is "exceptions" for exceptions and "logs" for logs. If folder location is null, it will save the file within the assembly folder. |
-| DefaultLevel | Level | Default notification level. **The default value is _Error_**. |
+| DefaultLevel | [Level](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Enum)| Default notification level. **The default value is _Error_**. |
 | Append | bool | Flag that determinate whether to append or not the exception/log. |
 | Disable | bool | Determinate whether the exception/log is enable or not. You can disable all the exception/logs' logging by settings this value to true. |
 | SaveLogOnFile | bool | Flag that determinate whether to save the log in a file or not. **The default value is _true_**. |
