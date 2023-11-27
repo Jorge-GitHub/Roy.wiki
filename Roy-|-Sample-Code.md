@@ -54,3 +54,37 @@ public class YourClass
 ```
 
 ---
+_Passing Custom RoySettings Object_
+
+You can pass a custom settings to the log method. You can create a new one by calling the constructor, or by calling LogExtension.CopySettings method.
+
+```cs
+using Roy.Logging;
+
+public class YourClass 
+{
+
+  public void AmazingCode()
+  {
+       // Roy settings with the default values created.
+       RoySetting settings = new RoySetting();
+       settings.Exception.LoadInformationSettings.LogMethodInformation = true;
+       // Roy settings with the values set by the application.
+       RoySetting copySettings = LogExtension.CopySettings();
+       copySettings.Exception.LoadInformationSettings.LogMachineInformation = true;
+
+       try
+       {
+           // Evil code fails.
+       }
+       catch (Exception ex)
+       {
+          ex.SaveAsync(settings);
+          ex.SaveAsync(copySettings);
+       }
+   }
+}
+```
+
+---
+
