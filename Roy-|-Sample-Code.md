@@ -85,6 +85,32 @@ public class YourClass
    }
 }
 ```
+---
+
+_Passing Level_
+
+You can set the level of exception/log by passing a [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) enum to the method.
+
+```cs
+using Roy.Logging;
+
+public class YourClass 
+{
+
+  public void AmazingCode()
+  {
+       try
+       {
+           // Evil code fails.
+       }
+       catch (Exception ex)
+       {
+          ex.SaveAsync(Level.Information);
+       }
+   }
+}
+```
 
 ---
+
 
