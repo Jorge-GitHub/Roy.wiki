@@ -31,7 +31,7 @@ using Roy.Logging.MVC.Extensions;
 public class YourClass 
 {
 
-  public void AmazingCode()
+  public void AmazingCode(HttpContext context)
   {
        // Log application details on exceptions.
        LogExtension.Settings.Exception.LoadInformationSettings.LogApplicationInformation = true;
