@@ -26,6 +26,7 @@ You can log the current the web user details by passing a WebApplicationHttpCont
 
 ```cs
 using Roy.Logging;
+using Roy.Logging.MVC.Extensions;
 
 public class YourClass 
 {
@@ -47,7 +48,10 @@ public class YourClass
        }
        catch (Exception ex)
        {
-          ex.SaveAsync(webApplicationHttpContext);
+          // 1. Add using Roy.Logging.MVC.Extensions;
+          // 2. Get the HttpContext and call the ToWebApplicationHttpContext method.
+          WebApplicationHttpContext webContext =context.ToWebApplicationHttpContext();
+          ex.SaveAsync(webContext);
        }
    }
 }
