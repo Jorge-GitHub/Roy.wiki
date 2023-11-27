@@ -104,6 +104,8 @@ Roy Logging JSON sample object:
 
 _LogExtension Object_
 
+[RoySetting](https://github.com/Jorge-GitHub/Roy/wiki/RoySetting-Object)
+
 | Parameter | Type     | Description                |
 | -------- | ------- | ------------------------- |
 | Settings | [RoySetting](https://github.com/Jorge-GitHub/Roy/wiki/RoySetting-Object) | Log settings (Exception and Logs). |
