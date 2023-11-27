@@ -15,8 +15,8 @@ _Parameters:_
 | SaveLogOnFile | bool | Flag that determinate whether to save the log in a file or not. **The default value is _true_**. |
 | Emails | List<EmailSetting>| Email settings. |
 | APIs| List<APISetting>| API settings. |
-| LevelsToSaveOnFile| List<Level>| Logs to save on a file. If null or empty, it will log/save any issue. You can filter the values issues types that you do not want to log by adding values to this list. |
-| LevelsToLogOnSystemEvent| List<Level>| Logs to log into the system event log. If null or empty, it will log/save any issue. You can filter the values issues types that you do not want to log by adding values to this list. |
+| LevelsToSaveOnFile| List<[Level](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Enum)>| Logs to save on a file. If null or empty, it will log/save any issue. You can filter the values issues types that you do not want to log by adding values to this list. |
+| LevelsToLogOnSystemEvent| List<[Level](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Enum)>| Logs to log into the system event log. If null or empty, it will log/save any issue. You can filter the values issues types that you do not want to log by adding values to this list. |
 | LoadInformationSettings| InformationSetting | Load information settings. You can load server, application, method, and web application (MVC only) information. |
 
 ---
