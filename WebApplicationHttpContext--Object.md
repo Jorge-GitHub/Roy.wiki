@@ -37,7 +37,7 @@ public class YourClass
        }
        catch (Exception ex)
        {
-          // 1.  Add using Roy.Logging.MVC.Extensions;
+          // 1. Add using Roy.Logging.MVC.Extensions;
           // 2. Get the HttpContext and call the ToWebApplicationHttpContext method.
           WebApplicationHttpContext webContext =context.ToWebApplicationHttpContext();
           ex.SaveAsync(webContext);
