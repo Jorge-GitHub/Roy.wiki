@@ -87,7 +87,7 @@ public class YourClass
 ```
 ---
 
-_Passing Level_
+_Passing Exception/Log Level_
 
 You can set the level of exception/log by passing a [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) enum to the method.
 
@@ -101,11 +101,16 @@ public class YourClass
   {
        try
        {
+           Artist singer = new Artist();
+           singer.Name = "Roy";
+           singer.LastName = "Orbinson";
+           singer.Description = "Roy Kelton Orbison was an American singer, songwriter, and musician.";
+           singer.LogAsync(Level.Information);
            // Evil code fails.
        }
        catch (Exception ex)
        {
-          ex.SaveAsync(Level.Information);
+          ex.SaveAsync(Level.Critical);
        }
    }
 }
