@@ -98,7 +98,22 @@ Roy Logging JSON sample object:
     }
   }
 ```
+---
 
+### Settings Detail
+
+_LogExtension Object_
+
+| Parameter | Type     | Description                |
+| -------- | ------- | ------------------------- |
+| Settings` | RoySetting | Log settings (Exception and Logs). |
+
+
+| Method | Return | Description                |
+| -------- | ------- | ------------------------- |
+| CopySettings` | RoySetting | Create a copy of the log settings. |
+
+---
 
 
 
