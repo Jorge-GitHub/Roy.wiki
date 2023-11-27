@@ -105,11 +105,13 @@ public class YourClass
            singer.Name = "Roy";
            singer.LastName = "Orbinson";
            singer.Description = "Roy Kelton Orbison was an American singer, songwriter, and musician.";
+           // Log message as information type.
            singer.LogAsync(Level.Information);
            // Evil code fails.
        }
        catch (Exception ex)
        {
+          // Log exception as critical type.
           ex.SaveAsync(Level.Critical);
        }
    }
