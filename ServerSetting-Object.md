@@ -1,6 +1,6 @@
 # ServerSetting  Object Details
 
-_ServerSetting  Object_
+_ServerSetting Object_
 
 _Parameters:_
 
