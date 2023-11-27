@@ -18,7 +18,32 @@ _Parameters:_
 | HeadersValues | List<string> |Headers values.|
 | UserLanguagePreferences | string | User preference language. |
 
+_Sample Code_
 
+```cs
+using Roy.Logging;
+using Roy.Logging.MVC.Extensions;
 
+public class YourClass 
+{
+
+  public void AmazingCode(HttpContext context)
+  {
+       // Log application details on exceptions.
+       LogExtension.Settings.Exception.LoadInformationSettings.LogApplicationInformation = true;
+       try
+       {
+           // Evil code fails.
+       }
+       catch (Exception ex)
+       {
+          // 1.  Add using Roy.Logging.MVC.Extensions;
+          // 2. Get the HttpContext and call the ToWebApplicationHttpContext method.
+          WebApplicationHttpContext webContext =context.ToWebApplicationHttpContext();
+          ex.SaveAsync(webContext);
+       }
+   }
+}
+```
 
 
