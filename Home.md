@@ -105,7 +105,8 @@ Roy Logging JSON sample object:
           ],
           "Language": "English"
         }
-      ]
+      ],
+      "APIs": []
     },
     "Log": {
       "DefaultFolderName": "logs",
