@@ -1,0 +1,56 @@
+# Sample Code
+
+_Basic Call_
+
+```cs
+using Roy.Logging;
+
+public void AmazingCode()
+{
+    try
+    {
+        // Evil code fails.
+    }
+    catch (Exception ex)
+    {
+        ex.SaveAsync();
+    }
+}
+```
+---
+_Passing Web Application Details_
+
+You can log the current the web user details by passing a WebApplicationHttpContext object.   
+
+**Note:** You have to set the LogApplicationInformation property for the Exception and/or Log settings to true. This property is located in the LoadInformationSettings property.
+
+```cs
+using Roy.Logging;
+
+public class YourClass 
+{
+
+  public void AmazingCode()
+  {
+       // Log application details on exceptions.
+       LogExtension.Settings.Exception.LoadInformationSettings.LogApplicationInformation = true;
+       // Log application details on logs calls.
+       LogExtension.Settings.Log.LoadInformationSettings.LogApplicationInformation = true;
+       try
+       {
+           Artist singer = new Artist();
+           singer.Name = "Roy";
+           singer.LastName = "Orbinson";
+           singer.Description = "Roy Kelton Orbison was an American singer, songwriter, and musician.";
+           singer.LogAsync();
+           // Evil code fails.
+       }
+       catch (Exception ex)
+       {
+          ex.SaveAsync(webApplicationHttpContext);
+       }
+   }
+}
+```
+
+---
