@@ -31,6 +31,8 @@ public class YourClass
   {
        // Log application details on exceptions.
        LogExtension.Settings.Exception.LoadInformationSettings.LogApplicationInformation = true;
+       // Log application details on logs calls.
+       LogExtension.Settings.Log.LoadInformationSettings.LogApplicationInformation = true;
        try
        {
            // Evil code fails.
