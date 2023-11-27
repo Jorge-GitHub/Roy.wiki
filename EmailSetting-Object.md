@@ -43,4 +43,4 @@ public void AmazingCode()
         LogExtension.Settings.Exception.Emails.Add(setting);
 }
 
-
+```
