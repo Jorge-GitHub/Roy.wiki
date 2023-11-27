@@ -17,6 +17,6 @@ _Parameters:_
 | APIs| List<[APISetting](https://github.com/Jorge-GitHub/Roy/wiki/APISetting-Object)>| API settings. You can call multiple APIs based on multiple [Level](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Enum) conditions, such as Error or Trace. |
 | LevelsToSaveOnFile| List<[Level](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Enum)>| Logs to save on a file. If null or empty, it will log/save any issue. You can filter the values issues types that you do not want to log by adding values to this list. |
 | LevelsToLogOnSystemEvent| List<[Level](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Enum)>| Logs to log into the system event log. If null or empty, it will log/save any issue. You can filter the values issues types that you do not want to log by adding values to this list. |
-| LoadInformationSettings| InformationSetting | Load information settings. You can load server, application, method, and web application (MVC only) information. |
+| LoadInformationSettings| [InformationSetting](https://github.com/Jorge-GitHub/Roy/wiki/InformationSetting-Object)| Load information settings. You can load server, application, method, and web application (MVC only) information. |
 
 ---
