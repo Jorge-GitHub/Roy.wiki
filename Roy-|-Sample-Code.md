@@ -117,7 +117,37 @@ public class YourClass
    }
 }
 ```
+---
 
+_Passing Custom Values_
+
+You can pass a custom message, exception/log ID, and parameters too.  
+
+**Note:** Roy will create a unique ID (GUID) if no id is provided.
+
+```cs
+using Roy.Logging;
+
+public class YourClass 
+{
+  public void AmazingCode()
+  {
+       try
+       {
+           Artist singer = new Artist();
+           singer.Name = "Roy";
+           singer.LastName = "Orbinson";
+           singer.Description = "Roy Kelton Orbison was an American singer, songwriter, and musician.";
+           singer.LogAsync("Saving an Artist", "artist1", null, "parameter 1", "parameter 2");
+           // Evil code fails.
+       }
+       catch (Exception ex)
+       {
+          ex.SaveAsync("Evil Exception Happens", "exception2", null, "parameter A", "parameter B");
+       }
+   }
+}
+```
 ---
 
 
