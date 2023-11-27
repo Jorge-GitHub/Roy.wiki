@@ -2,6 +2,8 @@
 
 _RoySetting Object_
 
+_Parameters:_
+
 | Parameter | Type     | Description                |
 | -------- | ------- | ------------------------- |
 | Exception | [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object)| Exception settings. |
