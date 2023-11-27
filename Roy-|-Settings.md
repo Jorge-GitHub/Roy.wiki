@@ -106,12 +106,12 @@ _LogExtension Object_
 
 | Parameter | Type     | Description                |
 | -------- | ------- | ------------------------- |
-| Settings | RoySetting | Log settings (Exception and Logs). |
+| Settings | [RoySetting](https://github.com/Jorge-GitHub/Roy/wiki/RoySetting-Object) | Log settings (Exception and Logs). |
 
 
 | Method | Return | Description                |
 | -------- | ------- | ------------------------- |
-| CopySettings | RoySetting | Create a copy of the log settings. |
+| CopySettings | [RoySetting](https://github.com/Jorge-GitHub/Roy/wiki/RoySetting-Object)| Create a copy of the log settings. |
 
 ---
 
