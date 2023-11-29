@@ -5,6 +5,8 @@ Anything you want, you got it. Anything you need, you got it. Anything at all, y
 
 [Roy's Website](https://jorge-github.github.io/Roy/)
 
+[Donate](https://www.paypal.com/donate/?hosted_button_id=R7WNFY544K8LQ)
+
 ---
 ### Features
 
@@ -131,3 +133,11 @@ Inside this folder, Roy will create an “exceptions” and a "logs" folder.
 This behavior can be changed by using the object LogExtension.Settings static property.
 
 You can make any changes to the settings by calling LogExtension.Settings static property.
+
+
+## Author
+- [Jorge Gonzalez](https://github.com/Jorge-GitHub)
+
+[![GPLv3 License](https://img.shields.io/badge/License-GPL%20v3-yellow.svg)](https://opensource.org/licenses/)
+
+[Donate](https://www.paypal.com/donate/?hosted_button_id=R7WNFY544K8LQ)
