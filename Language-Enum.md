@@ -4,6 +4,10 @@ Language to use for the email.
 
 _Language Enum_
 
+_Namespace_  
+
+Roy.Logging.Domain.Contants
+
 _Values:_
 
 | Name| Value | Description                |
