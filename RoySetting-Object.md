@@ -2,6 +2,10 @@
 
 _RoySetting Object_
 
+_Namespace_  
+
+Roy.Logging.Domain.Settings
+
 _Parameters:_
 
 | Parameter | Type     | Description                |
