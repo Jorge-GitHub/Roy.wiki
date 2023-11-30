@@ -4,6 +4,10 @@ Email receiver.
 
 _ReceiverSetting Object_
 
+_Namespace_  
+
+Roy.Logging.Domain.Settings.Web.EmailAspect
+
 _Parameters:_
 
 | Parameter | Type     | Description                |
