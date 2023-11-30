@@ -31,32 +31,25 @@ The code below, adds two [APISetting](https://github.com/Jorge-GitHub/Roy/wiki/A
 ```
 ---
 
-### Setting Emails for Logs
+### Setting APIs for Logs
 
-The code below, adds one [EmailSetting](https://github.com/Jorge-GitHub/Roy/wiki/EmailSetting-Object) objects to the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object) for the logs (LogExtension.Settings.Exception) feature that will send logsthat are only "Notice" and "Trace" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) types.
+The code below, adds one [APISetting](https://github.com/Jorge-GitHub/Roy/wiki/APISetting-Object) object to the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object) for the logs (LogExtension.Settings.Log) feature that will send logs that are only "Emergency" and "Notice" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) types.
 
 ```cs
     
-    /// Submit logs to the users that are "Notice" and "Trace" level only
-    public void AddingEmailToLogSettingsWithLevelFilterToException()
+    /// Submit logs to API that are "Emergency" and "Notice" level only
+    public void AddingAPIToLogWithFilter()
     {
-        EmailSetting settings = new EmailSetting();
-        settings.Server.Host = "smtp.youremail.server";
-        settings.From = "roy@email.me";
-        settings.DisplayNameFrom = "ROY Logger";
-        settings.UserAccount = "royrocks@email.me";
-        settings.UserPassword = "yourpassword";
-        ReceiverSetting receiver = new ReceiverSetting();
-        receiver.To = "royorbinson@email.me";
-        settings.Receivers.Add(receiver);
-        // Add level to the LevelsToReport list.
-        settings.LevelsToReport.Add(Level.Notice);
-        settings.LevelsToReport.Add(Level.Trace);
-        LogExtension.Settings.Log.Emails.Add(settings);
+        List<APISetting> apis = new List<APISetting>();
+        APISetting api = new APISetting();
+        api.URL = "https://jsonplaceholder.typicode.com/posts";
+        api.LevelsToPost.Add(Level.Emergency);
+        api.LevelsToPost.Add(Level.Notice);
+        LogExtension.Settings.Log.APIs.Add(api);
     }
 ```
 ---
 
-**Note: If LevelsToReport list is empty, then Roy will not filter the logs and exceptions by level. You will get all the [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) types**
+**Note: If LevelsToPost list is empty, then Roy will not filter the logs and exceptions by level. You will get all the [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) types**
 
 
