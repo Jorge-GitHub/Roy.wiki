@@ -4,6 +4,10 @@ Exception/log level.
 
 _Level Enum_
 
+_Namespace_  
+
+Roy.Logging.Domain.Contants
+
 _Values:_
 
 | Name| Value | Description                |
