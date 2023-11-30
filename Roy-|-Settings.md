@@ -4,6 +4,8 @@
 To start using Roy just add just add Roy.Logging to your using statements. 
 Now you can run "SaveAsync" method to save the any exception or log any object or primitive data injection.
 
+LogExtension is a [LogExtension](https://github.com/Jorge-GitHub/Roy/wiki/LogExtension-Object) static class.
+
 ```cs
 using Roy.Logging;
 
