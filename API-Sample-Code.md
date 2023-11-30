@@ -10,7 +10,7 @@ The code below, adds two [APISetting](https://github.com/Jorge-GitHub/Roy/wiki/A
 
 ```cs
     
-    /// Submit all the exceptions to the API
+    /// Submit all the exceptions to the API.
     public void AddingAPIToException()
     {
         List<APISetting> apis = new List<APISetting>();
@@ -19,7 +19,7 @@ The code below, adds two [APISetting](https://github.com/Jorge-GitHub/Roy/wiki/A
         LogExtension.Settings.Exception.APIs.Add(api);
     }
 
-    /// Submit exceptions that are "Trace" level only
+    /// Submit exceptions that are "Trace" level only.
     public void AddingAPIToExceptionWithFilter()
     {
         List<APISetting> apis = new List<APISetting>();
@@ -37,7 +37,7 @@ The code below, adds one [APISetting](https://github.com/Jorge-GitHub/Roy/wiki/A
 
 ```cs
     
-    /// Submit logs to API that are "Emergency" and "Notice" levels only
+    /// Submit logs to API that are "Emergency" and "Notice" levels type only.
     public void AddingAPIToLogWithFilter()
     {
         List<APISetting> apis = new List<APISetting>();
