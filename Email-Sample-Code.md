@@ -1,0 +1,44 @@
+## Email Sample Code
+
+You can Send the logs and exceptions by email to multiple accounts.
+You can filter the exceptions and logs that would be send to the users by [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type. 
+You need to create an [EmailSetting](https://github.com/Jorge-GitHub/Roy/wiki/EmailSetting-Object) object and add it to the email list on the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object) for the Exception (LogExtension.Settings.Exception) and Logs (LogExtension.Settings.Log) properties.
+
+
+The code below, adds two [EmailSetting](https://github.com/Jorge-GitHub/Roy/wiki/EmailSetting-Object) objects to the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object) for the exception feature. The first one will submit all the exceptions to the users, and the other one will send it only on exceptions that are "Warning" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type.
+
+```cs
+    
+    /// Submit all the exceptions to the users
+    public void AddingEmailToException()
+    {
+        EmailSetting settings = new EmailSetting();
+        settings.Server.Host = "smtp.youremail.server";
+        settings.From = "roy@email.me";
+        settings.DisplayNameFrom = "ROY Logger";
+        settings.UserAccount = "royrocks@email.me";
+        settings.UserPassword = "yourpassword";
+        ReceiverSetting receiver = new ReceiverSetting();
+        receiver.To = "royorbinson@email.me";
+        settings.Receivers.Add(receiver);        
+        LogExtension.Settings.Exception.Emails.Add(settings);
+    }
+
+    /// Send it exceptions that are "Warning" level only
+    public void AddingEmailWithLevelFilterToException()
+    {
+        EmailSetting settings = new EmailSetting();
+        settings.Server.Host = "smtp.youremail.server";
+        settings.From = "roy@email.me";
+        settings.DisplayNameFrom = "ROY Logger";
+        settings.UserAccount = "royrocks@email.me";
+        settings.UserPassword = "yourpassword";
+        ReceiverSetting receiver = new ReceiverSetting();
+        receiver.To = "royorbinson@email.me";
+        settings.Receivers.Add(receiver);
+        // Add level to the LevelsToReport list.
+        settings.LevelsToReport.Add(Level.Warning);
+        LogExtension.Settings.Exception.Emails.Add(settings);
+    }
+```
+---
