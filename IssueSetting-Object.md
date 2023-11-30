@@ -2,6 +2,10 @@
 
 _IssueSetting Object_
 
+_Namespace_  
+
+Roy.Logging.Domain.Settings.Attributes
+
 _Parameters:_
 
 | Parameter | Type     | Description                |
