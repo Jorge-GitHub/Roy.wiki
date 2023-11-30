@@ -15,7 +15,7 @@ Roy can load the settings from the appsettings.json file by calling the builder.
     var app = builder.Build();
     app.UseRoyExceptionHandler();
     // Passing the builder to the UseRoyExceptionHandler is similar to 
-    // calling the LoadRoySettings and UseRoyExceptionHandler methods.
+    // calling both the LoadRoySettings and UseRoyExceptionHandler methods.
     //app.UseRoyExceptionHandler(builder);
     ...
     app.Run();    
