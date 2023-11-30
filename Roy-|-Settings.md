@@ -46,15 +46,19 @@ To log any exception on your MVC app, add the code below on the Program.cs class
 
 ### Loading the Settings from Config File (MVC only)
 
-Roy can load the settings from the appsettings.json file by calling the app.UseRoyExceptionHandler method on the Program.cs file.   
+Roy can load the settings from the appsettings.json file by calling the builder.LoadRoySettings method on the Program.cs file.   
 
-**Note at this time, this will log any error that is throw by the application.**
+**Note passing the builder to app.UseRoyExceptionHandler method will load the settings and log any error that is throw by the application.**
 
 ```cs
     var builder = WebApplication.CreateBuilder(args);
+    builder.LoadRoySettings();
     ...
-    // Pass the builder object to the UseRoyExceptionHandler method.
-    app.UseRoyExceptionHandler(builder);
+    var app = builder.Build();
+    app.UseRoyExceptionHandler();
+    // Passing the builder to the UseRoyExceptionHandler is similar to 
+    // calling both the LoadRoySettings and UseRoyExceptionHandler methods.
+    //app.UseRoyExceptionHandler(builder);
     ...
     app.Run();    
 ```
