@@ -4,6 +4,10 @@ API settings.
 
 _APISetting Object_
 
+_Namespace_  
+
+Roy.Logging.Domain.Settings.Web.APIAspect;
+
 _Parameters:_
 
 | Parameter | Type     | Description                |
