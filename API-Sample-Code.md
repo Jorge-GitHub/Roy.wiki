@@ -6,40 +6,27 @@ You can filter the exceptions and logs submitted to your API by [Level](https://
 
 ### Setting APIs for Exceptions
 
-The code below, adds two [APISetting](https://github.com/Jorge-GitHub/Roy/wiki/APISetting-Object) object to the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object) for the exception feature. The first one will submit all the exceptions to the APIs, and the other one will send it only on exceptions that are "Warning" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type.
+The code below, adds two [APISetting](https://github.com/Jorge-GitHub/Roy/wiki/APISetting-Object) object to the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object) for the exception feature. The first one will submit all the exceptions to the APIs, and the other one will send it only on exceptions that are "Trace" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type.
 
 ```cs
     
-    /// Submit all the exceptions to the users
-    public void AddingEmailToException()
+    /// Submit all the exceptions to the API
+    public void AddingAPIToException()
     {
-        EmailSetting settings = new EmailSetting();
-        settings.Server.Host = "smtp.youremail.server";
-        settings.From = "roy@email.me";
-        settings.DisplayNameFrom = "ROY Logger";
-        settings.UserAccount = "royrocks@email.me";
-        settings.UserPassword = "yourpassword";
-        ReceiverSetting receiver = new ReceiverSetting();
-        receiver.To = "royorbinson@email.me";
-        settings.Receivers.Add(receiver);        
-        LogExtension.Settings.Exception.Emails.Add(settings);
+        List<APISetting> apis = new List<APISetting>();
+        APISetting api = new APISetting();
+        api.URL = "https://api.restful-api.dev/objects";
+        LogExtension.Settings.Exception.APIs.Add(api);
     }
 
-    /// Send it exceptions that are "Warning" level only
-    public void AddingEmailWithLevelFilterToException()
+    /// Submit exceptions that are "Trace" level only
+    public void AddingAPIToExceptionWithFilter()
     {
-        EmailSetting settings = new EmailSetting();
-        settings.Server.Host = "smtp.youremail.server";
-        settings.From = "roy@email.me";
-        settings.DisplayNameFrom = "ROY Logger";
-        settings.UserAccount = "royrocks@email.me";
-        settings.UserPassword = "yourpassword";
-        ReceiverSetting receiver = new ReceiverSetting();
-        receiver.To = "royorbinson@email.me";
-        settings.Receivers.Add(receiver);
-        // Add level to the LevelsToReport list.
-        settings.LevelsToReport.Add(Level.Warning);
-        LogExtension.Settings.Exception.Emails.Add(settings);
+        List<APISetting> apis = new List<APISetting>();
+        APISetting api = new APISetting();
+        api.URL = "https://jsonplaceholder.typicode.com/posts";
+        api.LevelsToPost.Add(Level.Trace);
+        LogExtension.Settings.Exception.APIs.Add(api);
     }
 ```
 ---
