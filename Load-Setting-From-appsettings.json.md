@@ -23,7 +23,7 @@ Roy can load the settings from the appsettings.json file by calling the builder.
 
 Roy Logging JSON sample object:
 
-The JSON below will set the Roy settings. It will set Email for all the Exceptions, but for Logs it will only send the ones that are "Warning" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type. In addition, it will call an API for exceptions that are "Critical" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type
+The JSON below will set the Roy settings. It will set Email for all the Exceptions, but for Logs it will only send the ones that are "Warning" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type. In addition, it will call an API for exceptions that are "Critical" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type.
 
 ```js client
   "RoyLogging": {
