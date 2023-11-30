@@ -46,11 +46,11 @@ The code below, adds two [EmailSetting](https://github.com/Jorge-GitHub/Roy/wiki
 
 ### Setting Emails for Logs
 
-The code below, adds one [EmailSetting](https://github.com/Jorge-GitHub/Roy/wiki/EmailSetting-Object) objects to the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object) for the logs (LogExtension.Settings.Exception) feature that will send logsthat are only "Notice" and "Trace" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) types.
+The code below, adds one [EmailSetting](https://github.com/Jorge-GitHub/Roy/wiki/EmailSetting-Object) objects to the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object) for the logs (LogExtension.Settings.Log) feature that will send logs that are only "Notice" and "Trace" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) types.
 
 ```cs
     
-    /// Submit logs to the users that are "Notice" and "Trace" level only
+    /// Submit logs to the users that are "Notice" and "Trace" type level only
     public void AddingEmailToLogSettingsWithLevelFilterToException()
     {
         EmailSetting settings = new EmailSetting();
