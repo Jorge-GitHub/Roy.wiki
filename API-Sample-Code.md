@@ -37,7 +37,7 @@ The code below, adds one [APISetting](https://github.com/Jorge-GitHub/Roy/wiki/A
 
 ```cs
     
-    /// Submit logs to API that are "Emergency" and "Notice" level only
+    /// Submit logs to API that are "Emergency" and "Notice" levels only
     public void AddingAPIToLogWithFilter()
     {
         List<APISetting> apis = new List<APISetting>();
