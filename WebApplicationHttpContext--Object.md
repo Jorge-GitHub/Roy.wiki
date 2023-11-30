@@ -4,6 +4,10 @@ Web application HttpContext details.
 
 _WebApplicationHttpContext  Object_
 
+_Namespace_  
+
+Roy.Logging.Domain.Program
+
 _Parameters:_
 
 | Parameter | Type     | Description                |
