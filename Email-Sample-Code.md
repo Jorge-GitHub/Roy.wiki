@@ -4,6 +4,7 @@ You can Send the logs and exceptions by email to multiple accounts.
 You can filter the exceptions and logs that would be send to the users by [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type. 
 You need to create an [EmailSetting](https://github.com/Jorge-GitHub/Roy/wiki/EmailSetting-Object) object and add it to the email list on the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object) for the Exception (LogExtension.Settings.Exception) and Logs (LogExtension.Settings.Log) properties.
 
+### Setting Emails for Exceptions
 
 The code below, adds two [EmailSetting](https://github.com/Jorge-GitHub/Roy/wiki/EmailSetting-Object) objects to the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object) for the exception feature. The first one will submit all the exceptions to the users, and the other one will send it only on exceptions that are "Warning" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type.
 
@@ -42,3 +43,33 @@ The code below, adds two [EmailSetting](https://github.com/Jorge-GitHub/Roy/wiki
     }
 ```
 ---
+
+### Setting Emails for Logs
+
+The code below, adds one [EmailSetting](https://github.com/Jorge-GitHub/Roy/wiki/EmailSetting-Object) objects to the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object) for the logs (LogExtension.Settings.Exception) feature that will send logsthat are only "Notice" and "Trace" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) types.
+
+```cs
+    
+    /// Submit logs to the users that are "Notice" and "Trace" level only
+    public void AddingEmailToLogSettingsWithLevelFilterToException()
+    {
+        EmailSetting settings = new EmailSetting();
+        settings.Server.Host = "smtp.youremail.server";
+        settings.From = "roy@email.me";
+        settings.DisplayNameFrom = "ROY Logger";
+        settings.UserAccount = "royrocks@email.me";
+        settings.UserPassword = "yourpassword";
+        ReceiverSetting receiver = new ReceiverSetting();
+        receiver.To = "royorbinson@email.me";
+        settings.Receivers.Add(receiver);
+        // Add level to the LevelsToReport list.
+        settings.LevelsToReport.Add(Level.Notice);
+        settings.LevelsToReport.Add(Level.Trace);
+        LogExtension.Settings.Log.Emails.Add(settings);
+    }
+```
+---
+
+**Note: If LevelsToReport list is empty, then Roy will not filter the logs and exceptions by level. You will get all the [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) types**
+
+
