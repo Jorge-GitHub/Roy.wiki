@@ -19,6 +19,8 @@ Roy can load the settings from the appsettings.json file by calling the app.UseR
 
 Roy Logging JSON sample object:
 
+The JSON below will set the Roy settings. It will set Email for all the Exceptions, but for Logs it will only send the ones that are "Warning" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type. In addition, it will call an API for exceptions that are "Critical" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type
+
 ```js client
   "RoyLogging": {
     "Exception": {
@@ -30,16 +32,16 @@ Roy Logging JSON sample object:
       },
       "Emails": [
         {
-          "UserAccount": "youremail@email.com",
-          "UserPassword": "password",
-          "From": "me@yahoo.com",
+          "UserAccount": "shania60@ethereal.email",
+          "UserPassword": "wK2jPUxzqdnsDBNCUj",
+          "From": "roy@yahoo.com",
           "DisplayNameFrom": "ROY Logger",
           "Server": {
-            "Host": "smtp.yourserver.com"
+            "Host": "smtp.ethereal.email"
           },
           "Receivers": [
             {
-              "To": "roy@email.com",
+              "To": "royorbinson@gmail.com",
               "BCC": "",
               "CC": "",
               "Subject": ""
@@ -48,11 +50,38 @@ Roy Logging JSON sample object:
           "Language": "English"
         }
       ],
-      "APIs": []
+      "APIs": [
+        {
+          "URL": "https://api.restful-api.dev/objects",
+          "LevelsToPost": [
+            "Critical"
+          ]
+        }
+      ]
     },
     "Log": {
       "DefaultFolderName": "logs",
-      "SaveLogOnFile": true
+      "Emails": [
+        {
+          "UserAccount": "shania60@ethereal.email",
+          "UserPassword": "wK2jPUxzqdnsDBNCUj",
+          "From": "roy@yahoo.com",
+          "DisplayNameFrom": "ROY Logger",
+          "Server": {
+            "Host": "smtp.ethereal.email"
+          },
+          "Receivers": [
+            {
+              "To": "royorbinson@gmail.com",
+              "BCC": "",
+              "CC": "",
+              "Subject": ""
+            }
+          ],
+          "Language": "English",
+          "LevelsToReport": [ "Warning" ]
+        }
+      ]
     }
   }
 ```
