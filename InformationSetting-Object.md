@@ -4,6 +4,10 @@ Load information settings. You can load server, application, method, and web app
 
 _InformationSetting Object_
 
+_Namespace_  
+
+Roy.Logging.Domain.Settings.Attributes
+
 _Parameters:_
 
 | Parameter | Type     | Description                |
