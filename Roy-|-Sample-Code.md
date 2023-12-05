@@ -93,7 +93,7 @@ public class YourClass
 
 _Passing Exception/Log Level_
 
-You can set the level of exception/log by passing an [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) level to the method.
+You can set the level of exception/log by passing an enum [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) to the method.
 
 ```cs
 using Roy.Logging;
