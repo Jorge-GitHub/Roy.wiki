@@ -20,9 +20,9 @@ public void AmazingCode()
 ---
 _Passing Web Application Details_
 
-You can log the current the web user details by passing a [WebApplicationHttpContext](https://github.com/Jorge-GitHub/Roy/wiki/WebApplicationHttpContext--Object) object.   
+You can log the current web user’s details by passing a [WebApplicationHttpContext](https://github.com/Jorge-GitHub/Roy/wiki/WebApplicationHttpContext--Object) object.   
 
-**Note:** You have to set the LogApplicationInformation property for the Exception and/or Log settings to true. This property is located in the LoadInformationSettings property.
+**Note:** You will need to set the LogApplicationInformation property for the Exception and/or Log settings to true. This property is located in the LoadInformationSettings property.
 
 ```cs
 using Roy.Logging;
@@ -60,7 +60,7 @@ public class YourClass
 ---
 _Passing Custom RoySettings Object_
 
-You can pass a custom settings to the log method. You can create a new one by calling the constructor, or by calling LogExtension.CopySettings method.
+You can pass custom settings to the log method. You can create a new one by calling the constructor or LogExtension.CopySettings method.
 
 ```cs
 using Roy.Logging;
@@ -93,7 +93,7 @@ public class YourClass
 
 _Passing Exception/Log Level_
 
-You can set the level of exception/log by passing a [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) enum to the method.
+You can set the level of exception/log by passing an [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) level to the method.
 
 ```cs
 using Roy.Logging;
@@ -125,9 +125,9 @@ public class YourClass
 
 _Passing Custom Values_
 
-You can pass a custom message, exception/log ID, and parameters too.  
+You can also pass a custom message, exception/log ID, and parameters.   
 
-**Note:** Roy will create a unique ID (GUID) if no id is provided.
+**Note:** Roy will create a unique ID (GUID) if no ID is provided.
 
 ```cs
 using Roy.Logging;
@@ -156,9 +156,9 @@ public class YourClass
 
 _Passing StackFrame_
 
-You can pass a [StackFrame](https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.stackframe?view=net-8.0) to the exception/log method.   
+You can pass a [StackFrame](https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.stackframe?view=net-8.0) to the exception/log method.    
 
-**Note:** Roy will log the method information if a [StackFrame](https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.stackframe?view=net-8.0) is passed and LoadInformationSettings.LogMethodInformation is set to true.
+**Note:** Roy will log the method information if a [StackFrame](https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.stackframe?view=net-8.0)  is passed and the LoadInformationSettings.LogMethodInformation is set to true.
 
 ```cs
 using Roy.Logging;
