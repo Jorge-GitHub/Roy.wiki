@@ -1,4 +1,4 @@
-# ServerSetting  Object Details
+# ServerSetting Object Details
 
 _ServerSetting Object_
 
@@ -12,5 +12,5 @@ _Parameters:_
 | -------- | ------- | ------------------------- |
 | HostPassword | string | Server's password. |
 | Host | string | Host name or IP. |
-| Port | int | Email server port. **The default value is _587_**.  |
-| TimeOut | int | Email server time out. **The default value is _-1_**. To enable time out set this value to greater than 0. |
+| Port | int | E-mail server port. **The default value is _587_**. |
+| TimeOut | int | E-mail server time out. **The default value is _-1_**.  To enable time out, set this value to greater than 0. |
