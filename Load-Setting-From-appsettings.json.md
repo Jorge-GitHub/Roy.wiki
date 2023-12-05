@@ -1,12 +1,12 @@
 # Load Setting From appsettings.json
 
-For a MVC app, you can load the Roy settings from the appsettings.json file. 
+Load Setting From appsettings.json
 
 ### Loading the Settings from Config File (MVC only)
 
-Roy can load the settings from the appsettings.json file by calling the builder.LoadRoySettings method on the Program.cs file.   
+Roy can load the settings from the appsettings.json file by calling the builder.LoadRoySettings method on the Program.cs file. 
 
-**Note passing the builder to app.UseRoyExceptionHandler method will load the settings and log any error that is throw by the application.**
+**Note: Passing the builder to the app.UseRoyExceptionHandler method will load the settings and log any error produced by the application.**
 
 ```cs
     var builder = WebApplication.CreateBuilder(args);
@@ -23,7 +23,7 @@ Roy can load the settings from the appsettings.json file by calling the builder.
 
 Roy Logging JSON sample object:
 
-The JSON below will set the Roy settings. It will set Email for all the Exceptions, but for Logs it will only send the ones that are "Warning" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type. In addition, it will call an API for exceptions that are "Critical" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type.
+The JSON below will set the Roy settings. It will set the E-mail for all the Exceptions. However, for Logs, it will only send the ones that are of the "Warning" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type. In addition, it will call an API for exceptions that are of the "Critical" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type.
 
 ```js client
   "RoyLogging": {
