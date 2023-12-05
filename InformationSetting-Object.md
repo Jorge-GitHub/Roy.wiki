@@ -12,9 +12,9 @@ _Parameters:_
 
 | Parameter | Type     | Description                |
 | -------- | ------- | ------------------------- |
-| LogMethodInformation | bool|Flag that determinate whether to log the method information or not on the exception/log logging. |
-| LogApplicationInformation| bool| Flag that determinate whether to load the application information or not. |
-| LogMachineInformation | bool| Flag that determinate whether to load the machine/server information or not.  |
+| LogMethodInformation | bool| Flag that determines whether or not to log the method information on the exception/log logging. |
+| LogApplicationInformation| bool| Flag that determines whether or not to load the application information. |
+| LogMachineInformation | bool| Flag that determines whether or not to load the machine/server information. |
 
 
 _Sample Code_
