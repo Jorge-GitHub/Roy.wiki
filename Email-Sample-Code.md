@@ -1,12 +1,12 @@
-## Email Sample Code
+## E-mail Sample Code
 
-You can Send the logs and exceptions by email to multiple accounts.
-You can filter the exceptions and logs that would be send to the users by [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type. 
-You need to create an [EmailSetting](https://github.com/Jorge-GitHub/Roy/wiki/EmailSetting-Object) object and add it to the email list on the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object) for the Exception (LogExtension.Settings.Exception) and Logs (LogExtension.Settings.Log) properties.
 
-### Setting Emails for Exceptions
+You can send the logs and exceptions to multiple accounts by e-mail. You can filter the exceptions and logs that would be sent to the users by [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type. You need to create an E-[EmailSetting](https://github.com/Jorge-GitHub/Roy/wiki/EmailSetting-Object) object and add it to the e-mail list on the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object) for the Exception (LogExtension.Settings.Exception) and Logs (LogExtension.Settings.Log) properties.
 
-The code below, adds two [EmailSetting](https://github.com/Jorge-GitHub/Roy/wiki/EmailSetting-Object) objects to the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object) for the exception feature. The first one will submit all the exceptions to the users, and the other one will send it only on exceptions that are "Warning" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type.
+
+### Setting E-mails for Exceptions
+
+The code below adds two [EmailSetting](https://github.com/Jorge-GitHub/Roy/wiki/EmailSetting-Object) objects to the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object) for the exception feature. The first object will submit all the exceptions to the users. The second object will send it only on exceptions that are of the "Warning" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type.
 
 ```cs
     
@@ -44,9 +44,9 @@ The code below, adds two [EmailSetting](https://github.com/Jorge-GitHub/Roy/wiki
 ```
 ---
 
-### Setting Emails for Logs
+### Setting E-mails for Logs
 
-The code below, adds one [EmailSetting](https://github.com/Jorge-GitHub/Roy/wiki/EmailSetting-Object) objects to the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object) for the logs (LogExtension.Settings.Log) feature that will send logs that are only "Notice" and "Trace" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) types.
+The code below adds one [EmailSetting](https://github.com/Jorge-GitHub/Roy/wiki/EmailSetting-Object) object to the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object) for the logs (LogExtension.Settings.Log) feature. It will only send logs that are of the "Notice" and "Trace" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) types.
 
 ```cs
     
@@ -70,6 +70,5 @@ The code below, adds one [EmailSetting](https://github.com/Jorge-GitHub/Roy/wiki
 ```
 ---
 
-**Note: If LevelsToReport list is empty, then Roy will not filter the logs and exceptions by level. You will get all the [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) types**
-
+**Note: If the LevelsToReport list is empty, Roy will not filter the logs and exceptions by level. You will be presented with all the [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) types**
 
