@@ -1,12 +1,12 @@
 ## API Sample Code
 
-You can submit the logs and exceptions to multiple APIs so you can apply your custom business logic to them. They will be [POST](https://www.w3schools.com/tags/ref_httpmethods.asp) to your APIs.
+You can submit the logs and exceptions to multiple APIs to enable you to apply your custom business logic to them. They will be [POST](https://www.w3schools.com/tags/ref_httpmethods.asp)to your APIs.
 
-You can filter the exceptions and logs submitted to your API by [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type. You have to create an [APISetting](https://github.com/Jorge-GitHub/Roy/wiki/APISetting-Object) object and add it to the APIs list on the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object) for the Exception (LogExtension.Settings.Exception) and Logs (LogExtension.Settings.Log) properties.
+You can filter the exceptions and logs submitted to your API by [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type. To do this, you will need to create an [APISetting](https://github.com/Jorge-GitHub/Roy/wiki/APISetting-Object) object and add it to the APIs list on the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object) for the Exception (LogExtension.Settings.Exception) and Logs (LogExtension.Settings.Log) properties.
 
 ### Setting APIs for Exceptions
 
-The code below, adds two [APISetting](https://github.com/Jorge-GitHub/Roy/wiki/APISetting-Object) object to the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object) for the exception feature. The first one will submit all the exceptions to the APIs, and the other one will send it only on exceptions that are "Trace" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type.
+The code below adds two [APISetting](https://github.com/Jorge-GitHub/Roy/wiki/APISetting-Object)objects to the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object) for the exception feature. The first object will submit all the exceptions to the APIs. The second will send it only on exceptions that are of the "Trace" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type.
 
 ```cs
     
@@ -33,7 +33,7 @@ The code below, adds two [APISetting](https://github.com/Jorge-GitHub/Roy/wiki/A
 
 ### Setting APIs for Logs
 
-The code below, adds one [APISetting](https://github.com/Jorge-GitHub/Roy/wiki/APISetting-Object) object to the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object) for the logs (LogExtension.Settings.Log) feature that will send logs that are only "Emergency" and "Notice" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) types.
+The code below adds one [APISetting](https://github.com/Jorge-GitHub/Roy/wiki/APISetting-Object) object to the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object) for the logs (LogExtension.Settings.Log) feature. It will only send logs that are of the "Emergency" and "Notice" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) types.
 
 ```cs
     
@@ -50,6 +50,7 @@ The code below, adds one [APISetting](https://github.com/Jorge-GitHub/Roy/wiki/A
 ```
 ---
 
-**Note: If LevelsToPost list is empty, then Roy will not filter the logs and exceptions by level. You will get all the [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) types**
+**Note: If the LevelsToPost list is empty, Roy will not filter the logs and exceptions by [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum). 
+You will be presented with all the [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) types.**
 
 
