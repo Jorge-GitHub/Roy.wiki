@@ -1,6 +1,6 @@
 # Language Enum Details
 
-Language to use for the email.
+Language to use for the E-mail.
 
 _Language Enum_
 
