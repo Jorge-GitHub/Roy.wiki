@@ -1,4 +1,4 @@
-# WebApplicationHttpContext Object Details  
+# WebApplicationHttpContext Object Details
 
 Web application HttpContext details.
 
@@ -12,14 +12,14 @@ _Parameters:_
 
 | Parameter | Type     | Description                |
 | -------- | ------- | ------------------------- |
-| CurrentURL | string | Current page | 
-| CurrentURLParameters | string | Current page parameters |
+| CurrentURL | string | Current page. | 
+| CurrentURLParameters | string | Current page parameters. |
 | PreviousURL| string | Previous URL. |
 | UserHostIP | string | User's IP. |
-| IsSecureConnection | bool | Flag that indicates whether the application is running in a secure connection. |
+| IsSecureConnection | bool | Flag that indicates whether the application is running via a secure connection. |
 | UserDomainName | string | Network domain name associated with the current user. |
-| CookiesValues | List<string> |Cookies values. |
-| HeadersValues | List<string> |Headers values.|
+| CookiesValues | List<string> | Cookies values. |
+| HeadersValues | List<string> | Headers values.|
 | UserLanguagePreferences | string | User preference language. |
 
 _Sample Code_
