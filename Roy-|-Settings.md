@@ -1,10 +1,11 @@
 # Roy - Settings.
 
 ### How to Start
-To start using Roy just add just add Roy.Logging to your using statements. 
-Now you can run "SaveAsync" method to save the any exception or log any object or primitive data injection.
 
-LogExtension is a [LogExtension](https://github.com/Jorge-GitHub/Roy/wiki/LogExtension-Object) static class.
+To start using Roy, simply add Roy.Logging to your using statements. 
+You can now run the "SaveAsync" method to save any exception or log any object or primitive data injection.
+
+The LogExtension is a [LogExtension](https://github.com/Jorge-GitHub/Roy/wiki/LogExtension-Object) static class.
 
 ```cs
 using Roy.Logging;
@@ -19,7 +20,7 @@ public void AmazingClass()
 ### Changing the Settings on Code
 
 You can change Roy's behavior by making changes to the LogExtension.Settings object. 
-This is a static object and can be changed on code or compilation time.
+This is a static object that can be changed via code or compilation time.
 
 ```cs
 using Roy.Logging;
@@ -35,7 +36,7 @@ public void AmazingClass()
 ---
 ### Logging all the Exceptions (MVC only)
 
-To log any exception on your MVC app, add the code below on the Program.cs class. Add it before the app.Run() method call.
+To log any exception on your MVC app, add the code below to the Program.cs class before the app.Run() method call.
 
 ```cs
     // Add the line below on Program.cs file, before the app.Run() method call.
@@ -46,11 +47,11 @@ To log any exception on your MVC app, add the code below on the Program.cs class
 ```
 ---
 
-### Loading the Settings from Config File (MVC only)
+### Loading the Settings from the Config File (MVC only)
 
-Roy can load the settings from the appsettings.json file by calling the builder.LoadRoySettings method on the Program.cs file.   
+Roy can load the settings from the appsettings.json file by calling the builder.LoadRoySettings method in the Program.cs file.   
 
-**Note passing the builder to app.UseRoyExceptionHandler method will load the settings and log any error that is throw by the application.**
+**Note: Passing the builder to the app.UseRoyExceptionHandler method will load the settings and log any error that is thrown by the application.**
 
 ```cs
     var builder = WebApplication.CreateBuilder(args);
@@ -65,7 +66,7 @@ Roy can load the settings from the appsettings.json file by calling the builder.
     app.Run();    
 ```
 
-Roy Logging JSON sample object:
+### Roy Logging JSON Sample Object:
 
 ```js client
   "RoyLogging": {
