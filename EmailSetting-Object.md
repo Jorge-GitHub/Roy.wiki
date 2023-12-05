@@ -10,19 +10,19 @@ _Parameters:_
 
 | Parameter | Type     | Description                |
 | -------- | ------- | ------------------------- |
-| UserAccount | string | User email server account's name. |
-| UserPassword | string | User's email server password. |
-| From | string | From email. |
-| DisplayNameFrom | string | Display from value. This is the name that will appear on the senders section. |
-| DefaultEmailSubject| string | Default email's subject. |
-| DefaultEmailBody | string | Default email's body. |
-| DefaultIsTextBody | bool | Default flag indicating whether the be send as text or HTML. By default it will be send as HTML. |
-| EnableSSL| bool | Flag that indicate if the email will be send by using SSL. |
+| UserAccount | string | User account. |
+| UserPassword | string | User's e-mail server password. |
+| From | string | From e-mail. |
+| DisplayNameFrom | string | Display from value. This is the name that will appear in the sender’s section. |
+| DefaultEmailSubject| string | Default e-mail subject. |
+| DefaultEmailBody | string | Default e-mail body. |
+| DefaultIsTextBody | bool | Default flag indicating whether the e-mail should be sent as text or HTML. By default, e-mails will be sent as HTML. |
+| EnableSSL| bool | Flag that indicates if the e-mail will be sent using SSL. |
 | Server | [ServerSetting](https://github.com/Jorge-GitHub/Roy/wiki/ServerSetting-Object) | Server settings. |
-| Receivers| List<[ReceiverSetting](https://github.com/Jorge-GitHub/Roy/wiki/ReceiverSetting-Object)> | Email receivers. |
-| LevelsToReport | List<[Level](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Enum)>| Exception levels to report. If null or empty, it will email all the exceptions. |
-| DisableEmailSending | bool | Flag that determinate whether to disable or not sending the emails to the list. |
-| Language | [Language](https://github.com/Jorge-GitHub/Roy/wiki/Language-Enum)| Language to use for the email format. Currently Roy supports English, Spanish, French, and German. **The default value is _English_**. |
+| Receivers| List<[ReceiverSetting](https://github.com/Jorge-GitHub/Roy/wiki/ReceiverSetting-Object)> | E-mail receivers. |
+| LevelsToReport | List<[Level](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Enum)>| Exception levels to report. If null or empty, all the exceptions will be e-mailed. |
+| DisableEmailSending | bool | Flag that determines whether or not to disable sending the e-mails to the list. |
+| Language | [Language](https://github.com/Jorge-GitHub/Roy/wiki/Language-Enum)| Language to use for the e-mail format. Roy currently supports English, Spanish, French, and German. **The default value is English**. |
 | Culture | [CultureInfo](https://learn.microsoft.com/en-us/dotnet/api/system.globalization.cultureinfo?view=net-8.0)| Culture to apply to the logging. |
 
 
