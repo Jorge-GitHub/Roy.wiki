@@ -1,5 +1,7 @@
 # EmailSetting Class Details
 
+Email settings.
+
 _EmailSetting Class_
 
 _Namespace_  
