@@ -20,7 +20,7 @@ public void AmazingCode()
 ---
 _Passing Web Application Details_
 
-You can log the current web user’s details by passing a [WebApplicationHttpContext](https://github.com/Jorge-GitHub/Roy/wiki/WebApplicationHttpContext--Object) object.   
+You can log the current web user’s details by passing a [WebApplicationHttpContext](https://github.com/Jorge-GitHub/Roy/wiki/WebApplicationHttpContext--Class) object.   
 
 **Note:** You will need to set the LogApplicationInformation property for the Exception and/or Log settings to true. This property is located in the LoadInformationSettings property.
 
