@@ -6,7 +6,7 @@
 _Schema :_
 
 | Parameter | Type     | Allow Nulls | Default Value |
-| -------- | ------- | ------------------------- |
+| -------- | ------- | ------------------------- | ------- |
 | Id | varchar(32) | NOT NULL | |
 | Level |  varchar(11) | NOT NULL | |
 | Message | varchar(32) | NULL | |
@@ -43,4 +43,4 @@ _Schema :_
 | WebApplicationCookiesValues | varchar(1000) | NULL | |
 | WebApplicationHeadersValues | varchar(1000) | NULL | |
 | WebApplicationUserLanguagePreferences | varchar(100) | NULL | |
-| CreatedDate | varchar(1000) | datetimeoffset(7) DEFAULT (getdate()) | |
+| CreatedDate | varchar(1000) | datetimeoffset(7)  | getdate()|
