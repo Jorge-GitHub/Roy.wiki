@@ -1,5 +1,7 @@
 # ProcessMessageDTO Class Details
 
+Data transfer object (DTO) returned by the logging service.
+
 _ProcessMessageDTO Class_
 
 _Namespace_  
