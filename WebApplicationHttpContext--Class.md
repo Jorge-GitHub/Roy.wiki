@@ -1,8 +1,8 @@
-# WebApplicationHttpContext Object Details
+# WebApplicationHttpContext Class Details
 
 Web application HttpContext details.
 
-_WebApplicationHttpContext  Object_
+_WebApplicationHttpContext  Class_
 
 _Namespace_  
 
