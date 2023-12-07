@@ -26,13 +26,16 @@ Roy Logging JSON sample object:
 The JSON below will set the Roy settings. It will set the E-mail for all the Exceptions. However, for Logs, it will only send the ones that are of the "Warning" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type. In addition, it will call an API for exceptions that are of the "Critical" [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type.
 
 ```js client
+{
+  "AllowedHosts": "*",
   "RoyLogging": {
     "Exception": {
-      "DefaultFolderName": "exceptions",
+      "DefaultFolderName": "exceptionsUT",
       "SaveLogOnFile": true,
-      "LogSettings": {
+      "LoadInformationSettings": {
         "LogApplicationInformation": true,
-        "LogMachineInformation": true
+        "LogMachineInformation": true,
+        "LogMethodInformation": true
       },
       "Emails": [
         {
@@ -61,10 +64,22 @@ The JSON below will set the Roy settings. It will set the E-mail for all the Exc
             "Critical"
           ]
         }
+      ],
+      "Databases": [
+        {
+          "DatabaseName": "RoyDev",
+          "StringConnection": "Data Source=DBName;Initial Catalog=RoyDev;Integrated Security=false;Trusted_Connection=True;TrustServerCertificate=True;User ID=madona;Password=45Pasword3",
+          "TableName": ""
+        }
       ]
     },
     "Log": {
-      "DefaultFolderName": "logs",
+      "DefaultFolderName": "logsUT",
+      "LoadInformationSettings": {
+        "LogApplicationInformation": true,
+        "LogMachineInformation": true,
+        "LogMethodInformation": true
+      },
       "Emails": [
         {
           "UserAccount": "shania60@ethereal.email",
@@ -85,8 +100,21 @@ The JSON below will set the Roy settings. It will set the E-mail for all the Exc
           "Language": "English",
           "LevelsToReport": [ "Warning" ]
         }
+      ],
+      "APIs": [
+        {
+          "URL": "https://api.restful-api.dev/objects"
+        }
+      ],
+      "Databases": [
+        {
+          "DatabaseName": "RoyDev",
+          "StringConnection": "Data Source=DBName;Initial Catalog=RoyDev;Integrated Security=false;Trusted_Connection=True;TrustServerCertificate=True;User ID=madona;Password=45Pasword3",
+          "TableName": ""
+        }
       ]
     }
   }
+}
 ```
 ---
