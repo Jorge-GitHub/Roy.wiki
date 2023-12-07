@@ -1,8 +1,8 @@
-# ReceiverSetting Object Details
+# ReceiverSetting Class Details
 
 Email receiver.
 
-_ReceiverSetting Object_
+_ReceiverSetting Class_
 
 _Namespace_  
 
