@@ -1,7 +1,7 @@
 ## E-mail Sample Code
 
 
-You can send the logs and exceptions to multiple accounts by e-mail. You can filter the exceptions and logs that would be sent to the users by [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type. You need to create an E-[EmailSetting](https://github.com/Jorge-GitHub/Roy/wiki/EmailSetting-Class) object and add it to the e-mail list on the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Class) for the Exception (LogExtension.Settings.Exception) and Logs (LogExtension.Settings.Log) properties.
+You can send the logs and exceptions to multiple accounts by e-mail. You can filter the exceptions and logs that would be sent to the users by [Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum) type. You need to create an [EmailSetting](https://github.com/Jorge-GitHub/Roy/wiki/EmailSetting-Class) object and add it to the e-mail list on the [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Class) for the Exception (LogExtension.Settings.Exception) and Logs (LogExtension.Settings.Log) properties.
 
 
 ### Setting E-mails for Exceptions
