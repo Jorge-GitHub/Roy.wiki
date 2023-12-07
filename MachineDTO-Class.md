@@ -1,5 +1,7 @@
 # MachineDTO Class Details
 
+Machine environment data transfer object (DTO).
+
 _MachineDTO Class_
 
 _Namespace_  
