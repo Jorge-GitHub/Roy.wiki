@@ -2,7 +2,7 @@
 
 Database settings.
 
-**Note**: You need to have the tables [RoyException](https://github.com/Jorge-GitHub/Roy/wiki/RoyException-Table-Schema) and RoyLog on your database. You can change the table's default names by setting the "TableName" property.
+**Note**: You need to have the tables [RoyException](https://github.com/Jorge-GitHub/Roy/wiki/RoyException-Table-Schema) and [RoyLog](https://github.com/Jorge-GitHub/Roy/wiki/RoyLog-Table-Schema) on your database. You can change the table's default names by setting the "TableName" property.
 
 _DatabaseSetting Class_
 
