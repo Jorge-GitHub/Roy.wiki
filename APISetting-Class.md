@@ -12,7 +12,7 @@ _Parameters:_
 
 | Parameter | Type     | Description                |
 | -------- | ------- | ------------------------- |
-| LevelsToPost | List<[Level](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Enum)>| Issues levels to post. If null or empty, all the issues will be posted.|
+| LevelsToPost | List<[Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum)>| Issues levels to post. If null or empty, all the issues will be posted.|
 | DisablePost| bool | Flag that determines whether or not to disable message posting. |
 | URL | string | API's URL to post the message. |
 
