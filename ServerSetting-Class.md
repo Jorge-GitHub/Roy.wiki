@@ -1,5 +1,7 @@
 # ServerSetting Class Details
 
+Email server settings.
+
 _ServerSetting Class_
 
 _Namespace_  
