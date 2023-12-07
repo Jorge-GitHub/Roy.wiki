@@ -1,6 +1,6 @@
 # LogDTO Class Details
 
-_LogDTO  Class_
+_LogDTO Class_
 
 _Namespace_  
 
