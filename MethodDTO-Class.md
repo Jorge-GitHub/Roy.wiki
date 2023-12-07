@@ -15,4 +15,4 @@ _Parameters:_
 | CallerFileName | string | File name containing the code being executed. This information is normally extracted from the debugging symbols for the executable. | 
 | CallerMethodName | string | Method name making the call. | 
 | CallerLineNumber | int | Line number in the file containing the code being executed. This information is normally extracted from the debugging symbols for the executable. | 
-| Parameters | List<ParameterDTO> | Method's parameters. | 
+| Parameters | List<[ParameterDTO](https://github.com/Jorge-GitHub/Roy/wiki/ParameterDTO-Class)> | Method's parameters. | 
