@@ -1,6 +1,6 @@
-# RoySetting Object Details
+# RoySetting Class Details
 
-_RoySetting Object_
+_RoySetting Class_
 
 _Namespace_  
 
