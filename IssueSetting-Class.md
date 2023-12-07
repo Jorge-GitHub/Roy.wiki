@@ -24,5 +24,6 @@ _Parameters:_
 | LevelsToSaveOnFile| List<[Level](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Enum)>| Logs to Save in a File: If null or empty, all issues will be logged/saved. You can filter specific issue types that you do not want to log by adding values to this list. |
 | LevelsToLogOnSystemEvent| List<[Level](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Enum)>| Logs for System Event Log: If null or empty, all issues will be logged/saved. You can filter specific issue types that you do not want to log by adding values to this list. |
 | LoadInformationSettings| [InformationSetting](https://github.com/Jorge-GitHub/Roy/wiki/InformationSetting-Object)| Load Information Settings: You can load server, application, method, and web application (MVC only) information. |
+| Databases | List<[DatabaseSetting](https://github.com/Jorge-GitHub/Roy/wiki/DatabaseSetting-Class)> | Database settings. You can save the log into multiple databases based on multiple Level conditions, such as Error or Trace. |
 
 ---
