@@ -1,6 +1,6 @@
-# EmailSetting Object Details
+# EmailSetting Class Details
 
-_EmailSetting Object_
+_EmailSetting Class_
 
 _Namespace_  
 
