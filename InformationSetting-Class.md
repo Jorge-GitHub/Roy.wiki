@@ -1,8 +1,8 @@
-# InformationSetting Object Details
+# InformationSetting Class Details
 
 Load information settings. You can load server, application, method, and web application (MVC only) information.
 
-_InformationSetting Object_
+_InformationSetting Class_
 
 _Namespace_  
 
