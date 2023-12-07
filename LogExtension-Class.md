@@ -1,5 +1,7 @@
 ### LogExtension Detail
 
+Log extensions settings.
+
 _LogExtension Class_
 
 _Namespace_  
