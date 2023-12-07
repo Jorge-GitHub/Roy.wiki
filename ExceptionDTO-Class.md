@@ -1,5 +1,6 @@
 # ExceptionDTO Class Details
 
+Exception details data transfer object (DTO).
 
 _ExceptionDTO  Class_
 
