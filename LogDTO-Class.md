@@ -1,11 +1,10 @@
 # LogDTO Class Details
 
-
 _LogDTO  Class_
 
 _Namespace_  
 
-Roy.Logging.Domain.Program
+Roy.Logging.Domain.DTO
 
 _Parameters:_
 
