@@ -1,5 +1,7 @@
 # LogDTO Class Details
 
+Log's detail data transfer object (DTO).
+
 _LogDTO Class_
 
 _Namespace_  
@@ -19,4 +21,4 @@ _Parameters:_
 | ApplicationInformation | ApplicationDTO | Application's information. | 
 | WebApplicationInformation | WebApplicationDTO | Web application's information. | 
 | StackFrame | MethodDTO | Stack frame making the call to the method. | 
-| CustomListOfParameters | object[] | list of parameters. | 
+| CustomListOfParameters | object[] | List of parameters. | 
