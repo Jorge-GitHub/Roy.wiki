@@ -1,6 +1,6 @@
-# ServerSetting Object Details
+# ServerSetting Class Details
 
-_ServerSetting Object_
+_ServerSetting Class_
 
 _Namespace_  
 
