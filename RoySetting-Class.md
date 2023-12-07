@@ -1,5 +1,7 @@
 # RoySetting Class Details
 
+Log settings.
+
 _RoySetting Class_
 
 _Namespace_  
