@@ -20,8 +20,8 @@ _Parameters:_
 | DefaultEmailBody | string | Default e-mail body. |
 | DefaultIsTextBody | bool | Default flag indicating whether the e-mail should be sent as text or HTML. By default, e-mails will be sent as HTML. |
 | EnableSSL| bool | Flag that indicates if the e-mail will be sent using SSL. |
-| Server | [ServerSetting](https://github.com/Jorge-GitHub/Roy/wiki/ServerSetting-Object) | Server settings. |
-| Receivers| List<[ReceiverSetting](https://github.com/Jorge-GitHub/Roy/wiki/ReceiverSetting-Object)> | E-mail receivers. |
+| Server | [ServerSetting](https://github.com/Jorge-GitHub/Roy/wiki/ServerSetting-Class) | Server settings. |
+| Receivers| List<[ReceiverSetting](https://github.com/Jorge-GitHub/Roy/wiki/ReceiverSetting-Class)> | E-mail receivers. |
 | LevelsToReport | List<[Level](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Enum)>| Exception levels to report. If null or empty, all the exceptions will be e-mailed. |
 | DisableEmailSending | bool | Flag that determines whether or not to disable sending the e-mails to the list. |
 | Language | [Language](https://github.com/Jorge-GitHub/Roy/wiki/Language-Enum)| Language to use for the e-mail format. Roy currently supports English, Spanish, French, and German. **The default value is English**. |
