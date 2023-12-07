@@ -1,6 +1,6 @@
 ### LogExtension Detail
 
-_LogExtension Object_
+_LogExtension Class_
 
 _Namespace_  
 
