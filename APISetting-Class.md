@@ -1,8 +1,8 @@
-# APISetting Object Details
+# APISetting Class Details
 
 API settings.
 
-_APISetting Object_
+_APISetting Class_
 
 _Namespace_  
 
