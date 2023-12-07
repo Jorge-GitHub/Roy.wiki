@@ -3,6 +3,10 @@
 **Note**: You need to have this table to be able to save the exceptions in your database.  
 **Note**: You can change the name of the table but not the columns. To change the name of the table set the "TableName" on the [DatabaseSetting](https://github.com/Jorge-GitHub/Roy/wiki/DatabaseSetting-Class) object.
 
+You can create the table manually or by running the script below.
+
+[https://github.com/Jorge-GitHub/Roy/blob/main/source/database/schema/Create%20RoyLog%20Table.sql](https://github.com/Jorge-GitHub/Roy/blob/main/source/database/schema/Create%20RoyLog%20Table.sql)
+
 _Schema :_
 
 | Column Name| Type     | Allow Nulls | Default Value |
