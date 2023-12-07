@@ -12,7 +12,7 @@ _Parameters:_
 
 | Parameter | Type     | Description                |
 | -------- | ------- | ------------------------- |
-| Exception | [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object)| Exception settings. |
-| Log| [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Object)| Log settings. |
+| Exception | [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Class)| Exception settings. |
+| Log| [IssueSetting](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Class)| Log settings. |
 
 ---
