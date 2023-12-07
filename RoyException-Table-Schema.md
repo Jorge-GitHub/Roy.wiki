@@ -5,7 +5,7 @@
 
 _Schema :_
 
-| Parameter | Type     | Allow Nulls | Default Value |
+| Column Name| Type     | Allow Nulls | Default Value |
 | -------- | ------- | ------------------------- | ------- |
 | Id | varchar(32) | NOT NULL | |
 | Level |  varchar(11) | NOT NULL | |
