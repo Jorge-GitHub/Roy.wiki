@@ -43,4 +43,4 @@ _Schema :_
 | WebApplicationCookiesValues | varchar(1000) | NULL | |
 | WebApplicationHeadersValues | varchar(1000) | NULL | |
 | WebApplicationUserLanguagePreferences | varchar(100) | NULL | |
-| CreatedDate | varchar(1000) | datetimeoffset(7)  | getdate()|
+| CreatedDate | datetimeoffset(7) | NOT NULL  | getdate()|
