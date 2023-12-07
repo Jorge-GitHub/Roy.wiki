@@ -12,7 +12,7 @@ _Parameters:_
 
 | Parameter | Type     | Description                |
 | -------- | ------- | ------------------------- |
-| CLRVersion | string | NET CLR Version. | 
+| CLRVersion | string | .NET CLR Version. | 
 | DomainName | string | Domain name. | 
 | Name | string | Machine's name. | 
 | OperativeSystemVersion | string | Operative system version. | 
