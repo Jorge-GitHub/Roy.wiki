@@ -22,7 +22,7 @@ _Parameters:_
 | EnableSSL| bool | Flag that indicates if the e-mail will be sent using SSL. |
 | Server | [ServerSetting](https://github.com/Jorge-GitHub/Roy/wiki/ServerSetting-Class) | Server settings. |
 | Receivers| List<[ReceiverSetting](https://github.com/Jorge-GitHub/Roy/wiki/ReceiverSetting-Class)> | E-mail receivers. |
-| LevelsToReport | List<[Level](https://github.com/Jorge-GitHub/Roy/wiki/IssueSetting-Enum)>| Exception levels to report. If null or empty, all the exceptions will be e-mailed. |
+| LevelsToReport | List<[Level](https://github.com/Jorge-GitHub/Roy/wiki/Level-Enum)>| Exception levels to report. If null or empty, all the exceptions will be e-mailed. |
 | DisableEmailSending | bool | Flag that determines whether or not to disable sending the e-mails to the list. |
 | Language | [Language](https://github.com/Jorge-GitHub/Roy/wiki/Language-Enum)| Language to use for the e-mail format. Roy currently supports English, Spanish, French, and German. **The default value is English**. |
 | Culture | [CultureInfo](https://learn.microsoft.com/en-us/dotnet/api/system.globalization.cultureinfo?view=net-8.0)| Culture to apply to the logging. |
