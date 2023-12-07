@@ -1,5 +1,7 @@
 # IssueSetting Class Details
 
+Settings.
+
 _IssueSetting Class_
 
 _Namespace_  
