@@ -51,5 +51,5 @@ public class YourClass
    }
 }
 ```
-**Note**: you can create a WebApplicationHttpContext object by calling extension ToWebApplicationHttpContext on a [HttpContext](https://learn.microsoft.com/en-us/dotnet/api/system.web.httpcontext?view=netframework-4.8.1&viewFallbackFrom=net-8.0) object.
+**Note**: You can create a WebApplicationHttpContext object by calling extension ToWebApplicationHttpContext on a [HttpContext](https://learn.microsoft.com/en-us/dotnet/api/system.web.httpcontext?view=netframework-4.8.1&viewFallbackFrom=net-8.0) object.
 
