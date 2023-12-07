@@ -1,6 +1,6 @@
-# IssueSetting Object Details
+# IssueSetting Class Details
 
-_IssueSetting Object_
+_IssueSetting Class_
 
 _Namespace_  
 
