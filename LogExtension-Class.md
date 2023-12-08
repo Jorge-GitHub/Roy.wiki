@@ -6,7 +6,7 @@ _LogExtension Class_
 
 _Namespace_  
 
-Avalon.Base.Extension.Types
+Roy.Logging.Domain.Settings
 
 _Parameters:_
 
