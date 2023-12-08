@@ -22,6 +22,189 @@ _Methods Overloads_:
 
 ```cs
 
+    /// <summary>
+    /// Log async.
+    /// </summary>
+    /// <typeparam name="TValue">
+    /// Value type to log.
+    /// </typeparam>
+    /// <param name="value">
+    /// Value type to log.
+    /// </param>
+    /// <param name="level">
+    /// Optional: Log's level. Default value is Log.
+    /// </param>
+    /// <param name="webApplicationHttpContext">
+    /// Optional: Web application HttpContext details.
+    /// </param>
+    /// <param name="listOfParameters">
+    /// Optional: List of parameters.
+    /// </param>
+    /// <returns>
+    /// Message returned by the logging service.
+    /// </returns>
+    public static async Task<ProcessMessageDTO> LogAsync<TValue>(
+        this TValue value, Level level = Level.Log, 
+        WebApplicationHttpContext? webApplicationHttpContext = null,
+        params object[] listOfParameters)
+
+    /// <summary>
+    /// Log async.
+    /// </summary>
+    /// <typeparam name="TValue">
+    /// Value type to log.
+    /// </typeparam>
+    /// <param name="value">
+    /// Value type to log.
+    /// </param>
+    /// <param name="frame">
+    /// Stack frame containing the method calling the log.
+    /// </param>
+    /// <param name="level">
+    /// Optional: Log's level. Default value is Log.
+    /// </param>
+    /// <param name="webApplicationHttpContext">
+    /// Optional: Web application HttpContext details.
+    /// </param>
+    /// <param name="listOfParameters">
+    /// Optional: List of parameters.
+    /// </param>
+    /// <returns>
+    /// Message returned by the logging service.
+    /// </returns>
+    public static async Task<ProcessMessageDTO> LogAsync<TValue>(
+        this TValue value, StackFrame frame, Level level = Level.Log, 
+        WebApplicationHttpContext? webApplicationHttpContext = null,
+        params object[] listOfParameters)
+
+    /// <summary>
+    /// Log async.
+    /// </summary>
+    /// <typeparam name="TValue">
+    /// Value type to log.
+    /// </typeparam>
+    /// <param name="value">
+    /// Value type to log.
+    /// </param>
+    /// <param name="level">
+    /// Optional: Log's level. Default value is Log.
+    /// </param>
+    /// <param name="webApplicationHttpContext">
+    /// Optional: Web application HttpContext details.
+    /// </param>
+    /// <param name="listOfParameters">
+    /// Optional: List of parameters.
+    /// </param>
+    /// <returns>
+    /// Message returned by the logging service.
+    /// </returns>
+    public static async Task<ProcessMessageDTO> LogAsync<TValue>(
+        this TValue value, RoySetting settings, Level level = Level.Log, 
+        WebApplicationHttpContext? webApplicationHttpContext = null,
+        params object[] listOfParameters)
+
+    /// <summary>
+    /// Log async.
+    /// </summary>
+    /// <typeparam name="TValue">
+    /// Value type to log.
+    /// </typeparam>
+    /// <param name="value">
+    /// Value type to log.
+    /// </param>
+    /// <param name="message">
+    /// Log's message.
+    /// </param>
+    /// <param name="level">
+    /// Optional: Log's level. Default value is Log.
+    /// </param>
+    /// <param name="webApplicationHttpContext">
+    /// Optional: Web application HttpContext details.
+    /// </param>
+    /// <param name="listOfParameters">
+    /// Optional: List of parameters.
+    /// </param>
+    /// <returns>
+    /// Message returned by the logging service.
+    /// </returns>
+    public static async Task<ProcessMessageDTO> LogAsync<TValue>(
+        this TValue value, string message, Level level = Level.Log,
+        WebApplicationHttpContext ? webApplicationHttpContext = null,
+        params object[] listOfParameters)
+
+    /// <summary>
+    /// Log async.
+    /// </summary>
+    /// <typeparam name="TValue">
+    /// Value type to log.
+    /// </typeparam>
+    /// <param name="value">
+    /// Value type to log.
+    /// </param>
+    /// <param name="identity">
+    /// Log's Id.
+    /// </param>
+    /// <param name="message">
+    /// Custom message.
+    /// </param>
+    /// <param name="level">
+    /// Optional: Log's level. Default value is Log.
+    /// </param>
+    /// <param name="webApplicationHttpContext">
+    /// Optional: Web application HttpContext details.
+    /// </param>
+    /// <param name="listOfParameters">
+    /// Optional: List of parameters.
+    /// </param>
+    /// <returns>
+    /// Message returned by the logging service.
+    /// </returns>
+    public static async Task<ProcessMessageDTO> LogAsync<TValue>(this TValue value,
+        string message, string identity, Level level = Level.Log,
+        WebApplicationHttpContext? webApplicationHttpContext = null,
+        params object[] listOfParameters)
+
+
+    /// <summary>
+    /// Log async.
+    /// </summary>
+    /// <typeparam name="TValue">
+    /// Value type to log.
+    /// </typeparam>
+    /// <param name="value">
+    /// Value type to log.
+    /// </param>
+    /// <param name="level">
+    /// Optional: Log's level. Default value is Log.
+    /// </param>
+    /// <param name="identity">
+    /// Log's Id.
+    /// </param>
+    /// <param name="message">
+    /// Custom message.
+    /// </param>
+    /// <param name="setting">
+    /// Log's settings.
+    /// </param>
+    /// <param name="frame">
+    /// Stack frame containing the method calling the log.
+    /// </param>
+    /// <param name="webApplicationHttpContext">
+    /// Optional: Web application HttpContext details.
+    /// </param>
+    /// <param name="listOfParameters">
+    /// Optional: List of parameters.
+    /// </param>
+    /// <returns>
+    /// Message returned by the logging service.
+    /// </returns>
+    public static async Task<ProcessMessageDTO> LogAsync<TValue>(
+        this TValue value, string message, string identity, 
+        RoySetting setting, StackFrame frame, Level level = Level.Log, 
+        WebApplicationHttpContext? webApplicationHttpContext = null,
+        params object[] listOfParameters)
+
+
 ```
 
 ---
