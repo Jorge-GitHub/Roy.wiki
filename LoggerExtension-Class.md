@@ -210,3 +210,36 @@ _Methods Overloads_:
 ---
 
 ### Sample Code
+
+```cs
+using Roy.Logging;
+using Roy.Logging.MVC.Extensions;
+
+public class YourClass 
+{
+
+  public void AmazingCode(HttpContext context)
+  {
+       // Log application details on exceptions.
+       LogExtension.Settings.Exception.LoadInformationSettings.LogApplicationInformation = true;
+       // Log application details on logs calls.
+       LogExtension.Settings.Log.LoadInformationSettings.LogApplicationInformation = true;
+       try
+       {
+           Artist singer = new Artist();
+           singer.Name = "Roy";
+           singer.LastName = "Orbinson";
+           singer.Description = "Roy Kelton Orbison was an American singer, songwriter, and musician.";
+           singer.LogAsync();
+           // Evil code fails.
+       }
+       catch (Exception ex)
+       {
+          // 1. Add using Roy.Logging.MVC.Extensions;
+          // 2. Get the HttpContext and call the ToWebApplicationHttpContext method.
+          WebApplicationHttpContext webContext = context.ToWebApplicationHttpContext();
+          ex.SaveAsync(webContext);
+       }
+   }
+}
+```
