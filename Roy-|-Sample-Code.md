@@ -1,5 +1,6 @@
 # Sample Code
 
+**Note**: Roy (SaveAsync/LogAsync) will return a [ProcessMessageDTO](https://github.com/Jorge-GitHub/Roy/wiki/ProcessMessageDTO-Class) object.
 _Basic Call_
 
 ```cs
