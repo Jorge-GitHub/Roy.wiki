@@ -12,13 +12,11 @@ Roy.Logging
 
 _Methods:_
 
-_Methods:_
-
 | Method | Return | Description                |
 | -------- | ------- | ------------------------- |
 | SaveAsync | [ProcessMessageDTO](https://github.com/Jorge-GitHub/Roy/wiki/ProcessMessageDTO-Class) object | Static method that saves an exception. |
 
-_Methods Overrides_:
+_Methods Overloads_:
 
 ```cs
 
