@@ -213,7 +213,6 @@ _Methods Overloads_:
 
 ```cs
 using Roy.Logging;
-using Roy.Logging.MVC.Extensions;
 
 public class YourClass 
 {
