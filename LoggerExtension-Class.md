@@ -2,7 +2,7 @@
 
 Log extensions.
 
-**Note**: LogAsync method will return a [ProcessMessageDTO](https://github.com/Jorge-GitHub/Roy/wiki/ProcessMessageDTO-Class) object. You can use this object to know if there were any errors saving the log on the database, system event, and or on a file. Or if failed sending the message to the email and APIs.  
+**Note**: LogAsync method will return a [ProcessMessageDTO](https://github.com/Jorge-GitHub/Roy/wiki/ProcessMessageDTO-Class) object. You can use this object to know if there were any errors saving the log on the database, system event, and or on a file. Or if failed sending the message to the email and/or APIs.  
 
 _LoggerExtension Class_
 
