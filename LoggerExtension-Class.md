@@ -12,10 +12,18 @@ Roy.Logging
 
 _Methods:_
 
-_Methods:_
-
 | Method | Return | Description                |
 | -------- | ------- | ------------------------- |
 | LogAsync| [ProcessMessageDTO](https://github.com/Jorge-GitHub/Roy/wiki/ProcessMessageDTO-Class) object | Static method that logs an object or a primitive. |
 
 
+---
+_Methods Overloads_:
+
+```cs
+
+```
+
+---
+
+### Sample Code
