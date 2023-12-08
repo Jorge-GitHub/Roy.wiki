@@ -23,7 +23,7 @@ _Methods Overloads_:
 ```cs
 
     /// <summary>
-    /// Log async.
+    /// Log the object or primitive.
     /// </summary>
     /// <typeparam name="TValue">
     /// Value type to log.
@@ -49,7 +49,7 @@ _Methods Overloads_:
         params object[] listOfParameters)
 
     /// <summary>
-    /// Log async.
+    /// Log the object or primitive.
     /// </summary>
     /// <typeparam name="TValue">
     /// Value type to log.
@@ -78,7 +78,7 @@ _Methods Overloads_:
         params object[] listOfParameters)
 
     /// <summary>
-    /// Log async.
+    /// Log the object or primitive.
     /// </summary>
     /// <typeparam name="TValue">
     /// Value type to log.
@@ -104,7 +104,7 @@ _Methods Overloads_:
         params object[] listOfParameters)
 
     /// <summary>
-    /// Log async.
+    /// Log the object or primitive.
     /// </summary>
     /// <typeparam name="TValue">
     /// Value type to log.
@@ -133,7 +133,7 @@ _Methods Overloads_:
         params object[] listOfParameters)
 
     /// <summary>
-    /// Log async.
+    /// Log the object or primitive.
     /// </summary>
     /// <typeparam name="TValue">
     /// Value type to log.
@@ -166,7 +166,7 @@ _Methods Overloads_:
 
 
     /// <summary>
-    /// Log async.
+    /// Log the object or primitive.
     /// </summary>
     /// <typeparam name="TValue">
     /// Value type to log.
