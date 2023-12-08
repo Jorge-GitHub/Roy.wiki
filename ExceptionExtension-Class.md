@@ -16,6 +16,7 @@ _Methods:_
 | -------- | ------- | ------------------------- |
 | SaveAsync | [ProcessMessageDTO](https://github.com/Jorge-GitHub/Roy/wiki/ProcessMessageDTO-Class) object | Static method that saves an exception. |
 
+---
 _Methods Overloads_:
 
 ```cs
