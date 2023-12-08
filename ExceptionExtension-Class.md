@@ -17,3 +17,23 @@ _Methods:_
 | Method | Return | Description                |
 | -------- | ------- | ------------------------- |
 | SaveAsync | [ProcessMessageDTO](https://github.com/Jorge-GitHub/Roy/wiki/ProcessMessageDTO-Class) object | Static method that saves an exception. |
+
+---
+
+### Sample Code
+
+```cs
+using Roy.Logging;
+
+public void AmazingCode()
+{
+    try
+    {
+        // Evil code fails.
+    }
+    catch (Exception ex)
+    {
+        ex.SaveAsync();
+    }
+}
+---
