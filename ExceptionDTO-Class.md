@@ -2,7 +2,7 @@
 
 Exception details data transfer object (DTO).
 
-_ExceptionDTO  Class_
+_ExceptionDTO Class_
 
 _Namespace_  
 
